@@ -56,7 +56,7 @@ body{
 font-family:var(--font-ui);
 background:var(--bg);
 color:var(--ink);
-line-height:1.55;
+line-height:1.62;
 -webkit-font-smoothing:antialiased;
 }
 .container{
@@ -100,7 +100,7 @@ margin:0 0 18px;
 letter-spacing:.01em;
 }
 .section-lede{
-max-width:62ch;color:var(--ink-soft);font-size:1.05rem;
+max-width:62ch;color:var(--ink-soft);font-size:1.05rem;line-height:1.72;
 }
 .btn{
 display:inline-flex;align-items:center;justify-content:center;gap:10px;
@@ -298,6 +298,9 @@ display:none;
 .hero-content{padding:140px 0 80px;}
 .hero-panel{padding:44px 40px;}
 }
+@media (min-width:1300px){
+.hero-panel{max-width:600px;}
+}
 /* ---------- Spotlight duo ---------- */
 .spotlight{background:var(--bg);position:relative;padding:0;}
 .spotlight-grid{display:grid;grid-template-columns:1fr;}
@@ -344,7 +347,8 @@ background:var(--surface);border:1px solid rgba(140,115,85,.18);
 border-radius:var(--radius-md);padding:14px 16px;
 }
 .feature-chip svg{flex-shrink:0;color:var(--green);margin-top:2px;}
-.feature-chip strong{display:block;font-size:.96rem;color:var(--ink);}
+.feature-chip strong{display:block;font-size:.96rem;color:var(--ink);margin-bottom:3px;}
+.chip-desc{display:block;font-size:.9rem;color:var(--ink-soft);line-height:1.5;}
 @media (min-width:860px){
 .presentation-grid{grid-template-columns:1fr 1fr;gap:64px;}
 .presentation-grid.is-reversed .presentation-photo{order:2;}
@@ -411,6 +415,8 @@ white-space:nowrap;flex-shrink:0;
 margin-top:24px;padding:16px 18px;border-radius:var(--radius-md);
 background:var(--sage-light);color:var(--green-dark);font-size:.88rem;
 }
+.menu-head .section-title{font-size:clamp(1.8rem,4vw,2.4rem);}
+.viandes-text .section-title{margin-bottom:0;}
 .wine-region{
 border:1px solid rgba(140,115,85,.25);border-radius:var(--radius-md);
 margin-bottom:12px;overflow:hidden;background:var(--surface);
@@ -668,15 +674,15 @@ Réserver sur WhatsApp
 <div class="feature-chips reveal-group">
 <div class="feature-chip">
 <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 12c2-4 5-7 8-7s6 3 8 7c-2 4-5 7-8 7s-6-3-8-7Z"/><circle cx="12" cy="12" r="2.4"/></svg>
-<span><strong>Cuisine thaïe authentique</strong>currys, pad thaï et nems préparés maison.</span>
+<span><strong>Cuisine thaïe authentique</strong><span class="chip-desc">currys, pad thaï et nems préparés maison.</span></span>
 </div>
 <div class="feature-chip">
 <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 13c0-5 3-9 7-9s7 4 7 9-3 7-7 7-7-2-7-7Z"/><path d="M9 13h6M9 17h6"/></svg>
-<span><strong>Viandes maturées jusqu'à 7 semaines</strong>Black Angus, Wagyu, côtes de bœuf d'exception.</span>
+<span><strong>Viandes maturées jusqu'à 7 semaines</strong><span class="chip-desc">Black Angus, Wagyu, côtes de bœuf d'exception.</span></span>
 </div>
 <div class="feature-chip">
 <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3v18M12 3c-3 2-5 5-5 9s2 7 5 9M12 3c3 2 5 5 5 9s-2 7-5 9"/></svg>
-<span><strong>Jardin tropical &amp; terrasse</strong>une ambiance chaleureuse, surtout en soirée.</span>
+<span><strong>Jardin tropical &amp; terrasse</strong><span class="chip-desc">une ambiance chaleureuse, surtout en soirée.</span></span>
 </div>
 </div>
 </div>
@@ -704,13 +710,13 @@ Réserver sur WhatsApp
 <div class="viandes-text">
 <svg class="branch-accent draw-line" viewBox="0 0 100 56" aria-hidden="true"><use href="#branch-line"/></svg>
 <p class="kicker">Le geste boucher</p>
-<h2 class="section-title" id="menu-title" style="margin-bottom:0;">Des viandes maturées qui s'imposent</h2>
+<h2 class="section-title" id="menu-title">Des viandes maturées qui s'imposent</h2>
 <p>Wagyu, Black Angus, côtes de bœuf Hereford, Salers ou Shorthorn. Chaque pièce est affinée plusieurs semaines pour un persillage et une saveur hors normes.</p>
 </div>
 </div>
 <div class="menu-head reveal">
 <p class="kicker">La carte <svg class="leaf-accent" viewBox="0 0 100 56" aria-hidden="true"><use href="#leaf-sprig"/></svg></p>
-<h3 class="section-title" style="font-size:clamp(1.8rem,4vw,2.4rem);">Entrées, plats thaïs, viandes &amp; douceurs</h3>
+<h3 class="section-title">Entrées, plats thaïs, viandes &amp; douceurs</h3>
 <p class="section-lede">Entrées thaïes, plats signature, pièces de bœuf d'exception, desserts maison et sélection de vins.</p>
 <!-- TODO client: remplacer par le PDF définitif une fois fourni -->
 <a class="btn btn-outline" href="assets/menu-la-case-31.pdf" download style="margin-top:6px;">
